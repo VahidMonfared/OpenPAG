@@ -1,112 +1,106 @@
 // Public article excerpts. See the per-source credits and CC BY 4.0 link in the reader.
 const excerpts = [
   {
-    "chapter": 1,
-    "chapterTitle": "Development and anatomy of the female reproductive tract",
-    "topic": "Müllerian ducts",
-    "question": "Which ducts form much of the female reproductive tract?",
-    "terms": [
-      "mullerian duct",
-      "mullerian ducts",
-      "paramesonephric",
-      "paramesonephric ducts",
-      "female reproductive tract",
-      "embryonic anlagen"
-    ],
-    "quote": "The paramesonephric or Müllerian ducts are the embryonic anlagen of most of the female reproductive tract.",
-    "title": "Mechanistic Drivers of Müllerian Duct Development and Differentiation Into the Oviduct",
-    "doi": "10.3389/fcell.2021.605301",
-    "authors": "Laura Santana Gonzalez, Ioanna A. Rota, Mara Artibani, Matteo Morotti, Zhiyuan Hu, Nina Wietek, Abdulkhaliq Alsaadi, Ashwag Albukhari, Tatjana Sauka-Spengler, Ahmed A. Ahmed",
-    "journal": "Front Cell Dev Biol",
-    "year": "2021",
-    "articleSection": "Introduction",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7982813/",
-    "edited": false,
-    "comparisons": [
-      {
-        "title": "Genetics of Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome: advancements and implications",
-        "journal": "Front Endocrinol (Lausanne)",
-        "year": "2024",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11063329/"
-      },
-      {
-        "title": "Identification of Genetic Causes in Mayer-Rokitansky-Küster-Hauser (MRKH) Syndrome: A Systematic Review of the Literature",
-        "journal": "Children (Basel)",
-        "year": "2022",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9322756/"
-      }
-    ]
-  },
-  {
     "chapter": 5,
     "chapterTitle": "Normal puberty",
-    "topic": "Thelarche",
-    "question": "Which milestone does the review link to the onset of puberty?",
+    "topic": "Adolescence",
+    "question": "How does the paper describe adolescence?",
     "terms": [
-      "thelarche",
-      "puberty",
-      "pubertal onset",
-      "breast development"
+      "adolescence",
+      "childhood to adulthood",
+      "adolescent development",
+      "pubertal development"
     ],
-    "quote": "Thelarche is a critical clinical milestone in the onset of puberty.",
-    "title": "Secular trends in age at pubertal onset assessed by breast development among Chinese girls: A systematic review",
-    "doi": "10.3389/fendo.2022.1042122",
-    "authors": "Wen Shu, Xin’nan Zong, Hui Li",
-    "journal": "Front Endocrinol (Lausanne)",
-    "year": "2022",
-    "articleSection": "1 Introduction",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9729541/",
+    "quote": "Adolescence is a life stage during which individuals transition from childhood to adulthood, experiencing physical, physiological and psychological changes.",
+    "title": "Characterization of pubertal development of girls in rural Bangladesh",
+    "doi": "10.1371/journal.pone.0247762",
+    "authors": "Jinhee Hur, Kerry J. Schulze, Andrew L. Thorne-Lyman, Lee S.-F. Wu, Saijuddin Shaikh, Hasmot Ali, Alain B. Labrique, Keith P. West",
+    "journal": "PLoS One",
+    "year": "2021",
+    "articleSection": "Introduction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8018666/",
     "edited": false,
     "comparisons": [
       {
-        "title": "The study of pubertal stage and age of menarche in girls in Isfahan province, Iran",
-        "journal": "BMC Pediatr",
+        "title": "Prevalence of adolescent pregnancy and evaluation of pregnancy outcomes: a retrospective study",
+        "journal": "Arch Gynecol Obstet",
         "year": "2025",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11783782/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12033177/"
       },
       {
-        "title": "Endocrine-Disrupting Chemicals and Their Effects during Female Puberty: A Review of Current Evidence",
-        "journal": "Int J Mol Sci",
-        "year": "2020",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7139481/"
+        "title": "Adolescents' Contraceptive Uptake in Ethiopia: A Meta-Analysis",
+        "journal": "Biomed Res Int",
+        "year": "2022",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9398775/"
       }
     ]
   },
   {
-    "chapter": 14,
-    "chapterTitle": "Abnormal uterine bleeding in adolescents",
-    "topic": "Abnormal uterine bleeding",
-    "question": "Which cycle features are included in the definition of AUB?",
+    "chapter": 8,
+    "chapterTitle": "Differences of sex development",
+    "topic": "Differences of sex development",
+    "question": "How does the Kenyan study define DSD?",
     "terms": [
-      "abnormal uterine bleeding",
-      "abnormal bleeding",
-      "aub",
-      "menstrual cycle",
-      "cycle features",
-      "period frequency",
-      "irregular periods"
+      "dsd",
+      "dsds",
+      "differences of sex development",
+      "disorders of sex development",
+      "kenyan study"
     ],
-    "quote": "Abnormal uterine bleeding (AUB) refers to any variation from a normal menstrual cycle in terms of frequency, regularity, duration, and volume.",
-    "title": "How should abnormal uterine bleeding be managed in people with bleeding disorders: a systematic review of the literature and thematic synthesis",
-    "doi": "10.1016/j.rpth.2025.103167",
-    "authors": "Rameen Masood, Vidiya Dev, Millie Gee, Katie Finch, Daniel M. Fletcher, Olufikayo Bamidele, Jo Traunter, David Allsup, Barbara-ann Guinn",
-    "journal": "Res Pract Thromb Haemost",
-    "year": "2025",
-    "articleSection": "Introduction",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12495142/",
+    "quote": "Disorders of Sex Development (DSD) are congenital conditions with atypical development of chromosomal, gonadal, or anatomical sex.",
+    "title": "Etiology and Clinical Presentation of Disorders of Sex Development in Kenyan Children and Adolescents",
+    "doi": "10.1155/2019/2985347",
+    "authors": "Prisca Amolo, Paul Laigong, Anjumanara Omar, Stenvert Drop",
+    "journal": "Int J Endocrinol",
+    "year": "2019",
+    "articleSection": "1. Introduction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6913164/",
+    "edited": true,
+    "comparisons": [
+      {
+        "title": "Spectrum and genotype–phenotype correlation of NR5A1 variants in 46,XY DSD: a systematic review and meta-analysis",
+        "journal": "Endocr Connect",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13178433/"
+      },
+      {
+        "title": "Molecular Biology of Pediatric and Adult Ovarian Germ Cell Tumors: A Review",
+        "journal": "Cancers (Basel)",
+        "year": "2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10251860/"
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "chapterTitle": "Congenital anomalies of the reproductive tract",
+    "topic": "MRKH syndrome",
+    "question": "How much is known about the origins of MRKH syndrome?",
+    "terms": [
+      "mrkh",
+      "mayer rokitansky kuster hauser"
+    ],
+    "quote": "The etiology of MRKH syndrome remains unclear.",
+    "title": "46,XX Differences of Sex Development outside congenital adrenal hyperplasia: pathogenesis, clinical aspects, puberty, sex hormone replacement therapy and fertility outcomes",
+    "doi": "10.3389/fendo.2024.1402579",
+    "authors": "Marianna Rita Stancampiano, Silvia Laura Carla Meroni, Carmen Bucolo, Gianni Russo",
+    "journal": "Front Endocrinol (Lausanne)",
+    "year": "2024",
+    "articleSection": "46,XX Differences of Sex Development / 46,XX DSD due to atypical differentiation of Mullerian structures / Mayer-Rokitansky-Küster-Hauser syndrome / Genetic",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11150773/",
     "edited": false,
     "comparisons": [
       {
-        "title": "Evaluation of Etiological Factors Associated With Abnormal Uterine Bleeding Among Teenage Girls in a Tertiary Care Center: A Cross-Sectional Study",
-        "journal": "Cureus",
-        "year": "2024",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441836/"
+        "title": "Mayer–Rokitansky–Kuster–Hauser Syndrome: From Radiological Diagnosis to Further Challenges—Review and Update",
+        "journal": "Diagnostics (Basel)",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12785829/"
       },
       {
-        "title": "The Prevalence of Abnormal Uterine Bleeding and Its Subtypes Among Adolescent Girls in India: A Systematic Review and Meta-Analysis",
-        "journal": "Cureus",
-        "year": "2026",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466079/"
+        "title": "Diagnosis and Management of Ovarian Tumor in Mayer-Rokitansky-Küster-Hauser (MRKH) Syndrome",
+        "journal": "Biomed Res Int",
+        "year": "2018",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867664/"
       }
     ]
   },
@@ -185,37 +179,36 @@ const excerpts = [
     ]
   },
   {
-    "chapter": 18,
-    "chapterTitle": "Polycystic ovary syndrome and hyperandrogenism",
-    "topic": "Hirsutism",
-    "question": "What type of hair growth does the review call hirsutism?",
+    "chapter": 19,
+    "chapterTitle": "Ovarian cysts, masses and torsion",
+    "topic": "Adnexal torsion",
+    "question": "What does the paper mean by adnexal torsion?",
     "terms": [
-      "hirsutism",
-      "terminal hair",
-      "hair growth",
-      "excess hair"
+      "adnexal torsion",
+      "ovarian torsion",
+      "torsion"
     ],
-    "quote": "Hirsutism is defined as the presence of excessive terminal hair growth in androgen-dependent regions.",
-    "title": "Characteristics of polycystic ovary syndrome throughout life",
-    "doi": "10.1177/2633494120911038",
-    "authors": "Yvonne V. Louwers, Joop S.E. Laven",
-    "journal": "Ther Adv Reprod Health",
-    "year": "2020",
-    "articleSection": "Adolescence",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7254582/",
-    "edited": false,
+    "quote": "Adnexal torsion involves the twisting of the fallopian tube and/or ovary with its vascular pedicle.",
+    "title": "Enhancing Pediatric Adnexal Torsion Diagnosis: Prediction Method Utilizing Machine Learning Techniques",
+    "doi": "10.3390/children10101612",
+    "authors": "Ahmad Turki, Enas Raml",
+    "journal": "Children (Basel)",
+    "year": "2023",
+    "articleSection": "1. Introduction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10605566/",
+    "edited": true,
     "comparisons": [
       {
-        "title": "Hyperandrogenism and Its Possible Effects on Endometrial Receptivity: A Review",
-        "journal": "Int J Mol Sci",
-        "year": "2023",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10419014/"
+        "title": "From Detorsion to Ovarian Reserve: Translational Mechanisms, Viability Assessment and Functional Recovery After Adnexal Torsion—A Narrative Review",
+        "journal": "Biomedicines",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13800629/"
       },
       {
-        "title": "Where are we in the diagnosis and treatment of hirsutism? A narrative review",
-        "journal": "Rev Endocr Metab Disord",
+        "title": "Transabdominal ultrasound for positive, negative, and equivocal ovarian and tubal torsion in girls",
+        "journal": "Emerg Radiol",
         "year": "2026",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13615992/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12901135/"
       }
     ]
   },
@@ -255,38 +248,38 @@ const excerpts = [
     ]
   },
   {
-    "chapter": 25,
-    "chapterTitle": "Pelvic inflammatory disease and vaginitis in adolescents",
-    "topic": "Pelvic inflammatory disease",
-    "question": "Which part of the genital tract does the review mention in its definition of PID?",
+    "chapter": 26,
+    "chapterTitle": "Adolescent pregnancy",
+    "topic": "Adolescent pregnancy",
+    "question": "What age range does the Ugandan paper define?",
     "terms": [
-      "pid",
-      "pelvic inflammation",
-      "pelvic inflammatory disease",
-      "upper genital tract",
-      "upper female genital tract"
+      "ugandan paper",
+      "uganda study",
+      "ugandan study",
+      "southwestern uganda",
+      "uganda"
     ],
-    "quote": "Pelvic inflammatory disease (PID) is an infection-induced inflammation affecting the upper female genital tract.",
-    "title": "Cross-Sectional Imaging of Pelvic Inflammatory Disease: Diagnostic Pearls and Pitfalls on CT and MR",
-    "doi": "10.3390/diagnostics15162001",
-    "authors": "Silvia Gigli, Marco Gennarini, Roberta Valerieva Ninkova, Valentina Miceli, Federica Curti, Sandrine Riccardi, Claudia Cutonilli, Flaminia Frezza, Chiara Amoroso, Carlo Catalano, Lucia Manganaro",
-    "journal": "Diagnostics (Basel)",
-    "year": "2025",
-    "articleSection": "1. Introduction",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12385091/",
-    "edited": false,
+    "quote": "Adolescent pregnancy describes pregnancy in girls between 10 and 19 years of age.",
+    "title": "Comorbidities of Adolescent Pregnancy at a Tertiary Teaching Hospital in Southwestern Uganda",
+    "doi": "10.7759/cureus.109957",
+    "authors": "Onesmus Byamukama, Charles Tushabomwe-Kazooba, Michael Kanyesigye, Annah Amwikirize, Arnold Kamugisha, Moses Ntaro, Henry Ochola, Joseph Ngonzi",
+    "journal": "Cureus",
+    "year": "2026",
+    "articleSection": "Introduction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13316267/",
+    "edited": true,
     "comparisons": [
       {
-        "title": "Non-Sexually Transmitted Infection (STI)-Related Pelvic Inflammatory Disease (PID)",
-        "journal": "Microorganisms",
-        "year": "2025",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12735436/"
+        "title": "Exploring barriers to implementing adolescent pregnancy prevention interventions in low- and middle-income countries: Perspectives from international experts",
+        "journal": "PLoS One",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693911/"
       },
       {
-        "title": "Acupuncture therapies for relieving pain in pelvic inflammatory disease: A systematic review and meta-analysis",
-        "journal": "PLoS One",
-        "year": "2024",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10830011/"
+        "title": "Maternal Outcomes of Adolescent Pregnancy in a Tertiary Hospital in Romania",
+        "journal": "J Clin Med",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860476/"
       }
     ]
   }

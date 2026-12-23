@@ -31,7 +31,8 @@
     latest = undefined;
   }
 
-  function bibliographies(papers) {
+  function bibliographies(evidence) {
+    const papers = evidence?.comparisons;
     const details = $("compare");
     if (!details) return;
     const list = $("comparisons");
@@ -40,6 +41,15 @@
     list.replaceChildren();
     if (papers?.length !== 2 || !papers.every(p =>
       /^https:\/\/pmc\.ncbi\.nlm\.nih\.gov\/articles\/PMC\d+\/$/.test(p.url))) return;
+    if ($("comparison-note")) {
+      let note = "They may support only part of the excerpt.";
+      if (evidence.url.endsWith("/PMC8018666/")) {
+        note = "Of the three passages compared, only the excerpt above explicitly says “physiological”.";
+      } else if (evidence.url.endsWith("/PMC10605566/")) {
+        note = "The first paper below cites the second, so these links do not provide independent confirmation.";
+      }
+      text("comparison-note", note);
+    }
     for (const p of papers) {
       const row = document.createElement("li");
       const link = document.createElement("a");
@@ -65,7 +75,7 @@
     $("citation").hidden = !evidence;
     $("credits").open = false;
     $("review").open = false;
-    bibliographies(evidence?.comparisons);
+    bibliographies(evidence);
     text("origin", origin);
     text("result-title", title);
     text("message", message);
