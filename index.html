@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta property="og:url" content="https://vahidmonfared.github.io/OpenPAG/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>OpenPAG • Ask the book. See the source.</title>
+  <meta name="theme-color" content="#082c30">
+  <meta name="description" content="Explore a research preview of OpenPAG, an offline literature assistant for pediatric and adolescent gynecology. Search eight cited excerpts in this browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OpenPAG • Ask the book. See the source.">
+  <meta property="og:description" content="Explore eight passages from a 33-chapter e-book on pediatric and adolescent gynecology. Questions stay in your browser.">
+  <meta property="og:image" content="https://vahidmonfared.github.io/OpenPAG/openpag-preview.png">
+  <meta property="og:image:alt" content="OpenPAG, a research preview for pediatric and adolescent gynecology">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="emblem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="evidence.js" defer></script>
+  <script src="atlas.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+    <symbol id="tune" viewBox="0 0 24 24"><path d="M3 7h5m5 0h8M3 17h8m5 0h5"/><circle cx="10.5" cy="7" r="2.5"/><circle cx="13.5" cy="17" r="2.5"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 20q-4-3-10-3V4q6 0 10 3v13q4-3 10-3V4q-6 0-10 3"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect width="13" height="13" x="8" y="8" rx="2"/><path d="M15 5V4q0-2-2-2H4q-2 0-2 2v9q0 2 2 2h1"/></symbol>
+  </svg>
+  <main>
+    <div class="cover" id="top">
+      <header class="wrap">
+        <a class="brand" href="#top" aria-label="OpenPAG home"><img src="emblem.svg" width="42" height="42" alt="">OpenPAG</a>
+        <nav aria-label="Main">
+          <a href="#library">Library</a><a href="#about">Offline app</a>
+          <button id="settings" type="button" aria-haspopup="dialog" aria-label="Search mode and privacy">
+            <svg aria-hidden="true"><use href="#tune"/></svg>
+            <span id="mode">Local search</span>
+          </button>
+        </nav>
+      </header>
+      <div class="hero wrap">
+        <section class="ask" aria-labelledby="intro">
+          <div class="eyebrow subject">Pediatric &amp; adolescent gynecology</div>
+          <h1 id="intro">Ask the book.<br><em>See the source.</em></h1>
+          <p class="deck">Try a sample of OpenPAG’s offline research assistant. Search eight excerpts and trace each one to its chapter and original article.</p>
+          <form id="ask" role="search" autocomplete="off">
+            <label class="sr" for="query">Ask a research question or enter a topic</label>
+            <input id="query" type="text" enterkeyhint="search" maxlength="200" placeholder="What is endometriosis?" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-describedby="notice">
+            <button type="submit" id="send" aria-label="Search excerpts"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </form>
+          <div class="suggestions" aria-label="Try a sample question">
+            <button data-sample="17" type="button">Endometriosis</button>
+            <button data-sample="16" type="button">Menstrual pain</button>
+            <button data-sample="29" type="button">Athlete triad</button>
+          </div>
+          <p id="notice"><svg aria-hidden="true"><use href="#lock"/></svg><span>Questions stay in this tab. Never enter patient details.</span></p>
+          <noscript>This sample needs JavaScript for local search.</noscript>
+        </section>
+        <div class="display">
+          <figure id="art">
+            <img src="atlas.svg" width="600" height="515" alt="An open book with a web of light rising from its pages">
+            <figcaption class="eyebrow">OpenPAG <i></i> 33-chapter e-book</figcaption>
+          </figure>
+          <article id="result" tabindex="-1" hidden aria-labelledby="result-title">
+            <button id="close" type="button" aria-label="Close result"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+            <p class="eyebrow" id="origin"></p>
+            <h2 id="result-title"></h2>
+            <p id="message" hidden></p>
+            <a id="browse" href="#library" hidden>Explore all eight excerpts <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <div id="citation" hidden>
+              <blockquote id="quote"></blockquote>
+              <p class="chapter"><svg aria-hidden="true"><use href="#book"/></svg><span id="chapter"></span></p>
+              <h3 id="paper"></h3>
+              <p id="source"></p>
+              <a id="doi" target="_blank" rel="noopener noreferrer"></a>
+              <div class="actions">
+                <a id="article" target="_blank" rel="noopener noreferrer">Read article <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+                <button type="button" id="copy-source"><svg aria-hidden="true"><use href="#copy"/></svg>Copy citation</button>
+              </div>
+              <details id="credits">
+                <summary>Authors &amp; license <span>CC BY 4.0</span></summary>
+                <p id="authors"></p>
+                <p><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0</a>. <span id="changes"></span> No endorsement is implied.</p>
+              </details>
+              <details id="review">
+                <summary>Review this excerpt <span id="flag-status">Optional</span></summary>
+                <p>Choose an editorial flag. Your selections stay in this tab until you reload. A flag never changes the book or certifies medical accuracy.</p>
+                <label for="flag">Editorial flag for this passage</label>
+                <select id="flag">
+                  <option value="">No flag</option>
+                  <option>Check chapter placement</option>
+                  <option>Check the quotation</option>
+                  <option>Add context</option>
+                  <option>Look for newer evidence</option>
+                </select>
+                <div class="actions">
+                  <button type="button" id="export" disabled>Save flags</button>
+                  <span id="count" role="status">No flagged excerpts</span>
+                </div>
+              </details>
+              <p class="caution">Research excerpt only. No clinical review or medical advice.</p>
+            </div>
+          </article>
+          <p id="feedback" role="status" class="sr"></p>
+        </div>
+      </div>
+    </div>
+    <section id="library" class="wrap" aria-labelledby="library-title">
+      <p class="eyebrow kicker">Research preview</p>
+      <div class="section-header">
+        <h2 id="library-title">Explore the library</h2>
+        <p>Choose a question to open its source.</p>
+      </div>
+      <div id="topics"></div>
+    </section>
+    <section id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <p class="eyebrow kicker">Inside OpenPAG</p>
+        <h2 id="about-title">The offline assistant</h2>
+        <div class="steps">
+          <section><h3>Read the e-book</h3>
+            <p>The full prototype organizes literature into 33 chapters. Each excerpt links to the original article so researchers can inspect its context and reuse terms.</p>
+          </section>
+          <section><h3>Ask on your device</h3>
+            <p>The desktop app pairs a locally fine-tuned language model with book search. It can show a draft with citations, quote a passage or decline when support is weak.</p>
+            <button type="button" id="ai-info" class="detail-link">Explore browser AI <svg aria-hidden="true"><use href="#tune"/></svg></button>
+          </section>
+          <section><h3>Review the evidence</h3>
+            <p>Open a sample excerpt, choose “Review this excerpt” and save editorial flags locally. The book is still under development. Automated checks can miss errors.</p>
+            <button type="button" id="review-sample" class="detail-link">Try a sample review <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p>OpenPAG <span>·</span> Research use only <span>·</span> No medical advice</p>
+    <button type="button" id="privacy">Privacy &amp; search mode</button>
+  </footer>
+  <dialog aria-labelledby="mode-heading" id="options">
+    <button id="dismiss" aria-label="Close settings" type="button"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <p class="eyebrow">This web preview</p>
+    <h2 id="mode-heading">How search works</h2>
+    <p>Topic search runs in this tab using eight article excerpts. The full desktop model, book and private weights are separate.</p>
+    <p>The page sends no questions to a server and saves no search history. Hosting providers may log page visits. Following a citation opens an external site. Keep all patient information out of the demo.</p>
+    <h3>Optional on-device language model</h3>
+    <p>A supported browser can use its own built-in model to select one of the eight excerpts. It can choose the wrong passage. Only original excerpts are displayed. Medical advice and personal cases are outside this demo.</p>
+    <p id="availability" role="status"></p>
+    <button type="button" id="toggle" hidden>Enable browser AI</button>
+    <p><a href="https://developer.chrome.com/docs/ai/prompt-api" target="_blank" rel="noopener noreferrer">Chrome Prompt API and device requirements ↗</a></p>
+  </dialog>
+</body>
+</html>
