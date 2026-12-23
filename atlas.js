@@ -31,6 +31,31 @@
     latest = undefined;
   }
 
+  function bibliographies(papers) {
+    const details = $("compare");
+    if (!details) return;
+    const list = $("comparisons");
+    details.open = false;
+    details.hidden = true;
+    list.replaceChildren();
+    if (papers?.length !== 2 || !papers.every(p =>
+      /^https:\/\/pmc\.ncbi\.nlm\.nih\.gov\/articles\/PMC\d+\/$/.test(p.url))) return;
+    for (const p of papers) {
+      const row = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = p.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.referrerPolicy = "no-referrer";
+      link.textContent = p.title + " ↗";
+      const journal = document.createElement("small");
+      journal.textContent = p.journal + " · " + p.year;
+      row.append(link, journal);
+      list.append(row);
+    }
+    details.hidden = false;
+  }
+
   function present(origin, title, message, evidence, focus = true) {
     $("art").hidden = true;
     $("result").hidden = false;
@@ -40,6 +65,7 @@
     $("citation").hidden = !evidence;
     $("credits").open = false;
     $("review").open = false;
+    bibliographies(evidence?.comparisons);
     text("origin", origin);
     text("result-title", title);
     text("message", message);
@@ -160,7 +186,7 @@
   });
   document.querySelectorAll("[data-sample]").forEach(button => {
     button.addEventListener("click", () => {
-      query.value = rowFor(button.dataset.sample).question;
+      query.value = rowFor(button.dataset.sample)?.question || button.textContent;
       ask();
     });
   });

@@ -80,6 +80,12 @@ blockquote{font:clamp(1.08rem,1.45vw,1.36rem)/1.45 var(--serif);padding-left:15p
 .actions a svg{transform:rotate(-45deg)}
 .actions button:hover,#close:hover,#dismiss:hover{background:#d7e4d9}
 details{border-top:1px solid var(--line);padding:11px 0}
+#comparisons{padding:0 0 0 1.4rem;margin:9px 0 4px}
+#comparisons li{font-size:.86rem;line-height:1.45;color:#11594e;padding-left:3px}
+#comparisons li+li{margin-top:11px}
+#comparisons a{font-weight:600;text-decoration:underline;text-decoration-color:#92bca9;text-underline-offset:3px}
+#comparisons a:hover{color:#082f2d;text-decoration-color:currentColor}
+#comparisons small{display:block;margin-top:4px;color:var(--muted);font-size:.8rem}
 #review label{display:block;margin:10px 0 6px;font-weight:600;font-size:.8rem}
 #flag{font:inherit;font-size:.95rem;color:var(--ink);border-radius:8px;border:1px solid #b6c9bc;padding:9px;width:100%;background:#fff}
 #review .actions{margin:9px 0}

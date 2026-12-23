@@ -55,7 +55,7 @@
           <div class="suggestions" aria-label="Try a sample question">
             <button data-sample="17" type="button">Endometriosis</button>
             <button data-sample="16" type="button">Menstrual pain</button>
-            <button data-sample="29" type="button">Athlete triad</button>
+            <button data-sample="25" type="button">PID definition</button>
           </div>
           <p id="notice"><svg aria-hidden="true"><use href="#lock"/></svg><span>Questions stay in this tab. Never enter patient details.</span></p>
           <noscript>This sample needs JavaScript for local search.</noscript>
@@ -81,12 +81,17 @@
                 <a id="article" target="_blank" rel="noopener noreferrer">Read article <svg aria-hidden="true"><use href="#arrow"/></svg></a>
                 <button type="button" id="copy-source"><svg aria-hidden="true"><use href="#copy"/></svg>Copy citation</button>
               </div>
-              <details id="credits">
+              <details id="compare" name="source-details" hidden>
+                <summary>Compare two papers <span>PubMed Central</span></summary>
+                <p>These papers may use different populations or definitions. The comparison has no medical sign-off.</p>
+                <ol id="comparisons"></ol>
+              </details>
+              <details id="credits" name="source-details">
                 <summary>Authors &amp; license <span>CC BY 4.0</span></summary>
                 <p id="authors"></p>
                 <p><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0</a>. <span id="changes"></span> No endorsement is implied.</p>
               </details>
-              <details id="review">
+              <details id="review" name="source-details">
                 <summary>Review this excerpt <span id="flag-status">Optional</span></summary>
                 <p>Choose an editorial flag. Your selections stay in this tab until you reload. A flag never changes the book or certifies medical accuracy.</p>
                 <label for="flag">Editorial flag for this passage</label>
@@ -130,7 +135,7 @@
             <button type="button" id="ai-info" class="detail-link">Explore browser AI <svg aria-hidden="true"><use href="#tune"/></svg></button>
           </section>
           <section><h3>Review the evidence</h3>
-            <p>Open a sample excerpt, choose “Review this excerpt” and save editorial flags locally. The book is still under development. Automated checks can miss errors.</p>
+            <p>Open a sample excerpt, choose “Review this excerpt” and save editorial flags locally. The excerpts have not been clinically reviewed. Agreement between papers does not establish clinical accuracy.</p>
             <button type="button" id="review-sample" class="detail-link">Try a sample review <svg aria-hidden="true"><use href="#arrow"/></svg></button>
           </section>
         </div>

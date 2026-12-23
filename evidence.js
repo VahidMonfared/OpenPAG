@@ -21,7 +21,21 @@ const excerpts = [
     "year": "2021",
     "articleSection": "Introduction",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7982813/",
-    "edited": false
+    "edited": false,
+    "comparisons": [
+      {
+        "title": "Genetics of Mayer-Rokitansky-Küster-Hauser (MRKH) syndrome: advancements and implications",
+        "journal": "Front Endocrinol (Lausanne)",
+        "year": "2024",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11063329/"
+      },
+      {
+        "title": "Identification of Genetic Causes in Mayer-Rokitansky-Küster-Hauser (MRKH) Syndrome: A Systematic Review of the Literature",
+        "journal": "Children (Basel)",
+        "year": "2022",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9322756/"
+      }
+    ]
   },
   {
     "chapter": 5,
@@ -42,7 +56,21 @@ const excerpts = [
     "year": "2022",
     "articleSection": "1 Introduction",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9729541/",
-    "edited": false
+    "edited": false,
+    "comparisons": [
+      {
+        "title": "The study of pubertal stage and age of menarche in girls in Isfahan province, Iran",
+        "journal": "BMC Pediatr",
+        "year": "2025",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11783782/"
+      },
+      {
+        "title": "Endocrine-Disrupting Chemicals and Their Effects during Female Puberty: A Review of Current Evidence",
+        "journal": "Int J Mol Sci",
+        "year": "2020",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7139481/"
+      }
+    ]
   },
   {
     "chapter": 14,
@@ -66,7 +94,21 @@ const excerpts = [
     "year": "2025",
     "articleSection": "Introduction",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12495142/",
-    "edited": false
+    "edited": false,
+    "comparisons": [
+      {
+        "title": "Evaluation of Etiological Factors Associated With Abnormal Uterine Bleeding Among Teenage Girls in a Tertiary Care Center: A Cross-Sectional Study",
+        "journal": "Cureus",
+        "year": "2024",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441836/"
+      },
+      {
+        "title": "The Prevalence of Abnormal Uterine Bleeding and Its Subtypes Among Adolescent Girls in India: A Systematic Review and Meta-Analysis",
+        "journal": "Cureus",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466079/"
+      }
+    ]
   },
   {
     "chapter": 16,
@@ -91,7 +133,21 @@ const excerpts = [
     "year": "2022",
     "articleSection": "1. Introduction",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8947708/",
-    "edited": false
+    "edited": false,
+    "comparisons": [
+      {
+        "title": "Endometriosis and Adolescence: The Impact of Dysmenorrhea",
+        "journal": "J Clin Med",
+        "year": "2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10488856/"
+      },
+      {
+        "title": "What is known about adolescent dysmenorrhoea in (and for) community health settings?",
+        "journal": "Front Reprod Health",
+        "year": "2024",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11300274/"
+      }
+    ]
   },
   {
     "chapter": 17,
@@ -112,7 +168,21 @@ const excerpts = [
     "year": "2025",
     "articleSection": "Introduction",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12454459/",
-    "edited": true
+    "edited": true,
+    "comparisons": [
+      {
+        "title": "Identifying serum microRNAs as biomarkers for endometriosis in adolescents and young adults",
+        "journal": "Reprod Biol Endocrinol",
+        "year": "2025",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12752412/"
+      },
+      {
+        "title": "Early intervention in endometriosis: Established benefits and potential for disease modification—A state‐of‐the‐art review",
+        "journal": "Acta Obstet Gynecol Scand",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852228/"
+      }
+    ]
   },
   {
     "chapter": 18,
@@ -133,7 +203,21 @@ const excerpts = [
     "year": "2020",
     "articleSection": "Adolescence",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7254582/",
-    "edited": false
+    "edited": false,
+    "comparisons": [
+      {
+        "title": "Hyperandrogenism and Its Possible Effects on Endometrial Receptivity: A Review",
+        "journal": "Int J Mol Sci",
+        "year": "2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10419014/"
+      },
+      {
+        "title": "Where are we in the diagnosis and treatment of hirsutism? A narrative review",
+        "journal": "Rev Endocr Metab Disord",
+        "year": "2026",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13615992/"
+      }
+    ]
   },
   {
     "chapter": 21,
@@ -154,29 +238,56 @@ const excerpts = [
     "year": "2023",
     "articleSection": "Fibroadenoma",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10559995/",
-    "edited": false
+    "edited": false,
+    "comparisons": [
+      {
+        "title": "A Comprehensive Review of Breast Fibroadenoma: Correlating Clinical and Pathological Findings",
+        "journal": "Cureus",
+        "year": "2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10765224/"
+      },
+      {
+        "title": "Understanding Fibroadenoma of the Breast: A Comprehensive Review of Pre-operative and Post-operative Clinicopathological Correlations",
+        "journal": "Cureus",
+        "year": "2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10823311/"
+      }
+    ]
   },
   {
-    "chapter": 29,
-    "chapterTitle": "Eating disorders, obesity and reproductive health",
-    "topic": "Female athlete triad",
-    "question": "What are the three parts of the female athlete triad?",
+    "chapter": 25,
+    "chapterTitle": "Pelvic inflammatory disease and vaginitis in adolescents",
+    "topic": "Pelvic inflammatory disease",
+    "question": "Which part of the genital tract does the review mention in its definition of PID?",
     "terms": [
-      "athlete triad",
-      "athletes triad",
-      "female athlete",
-      "athletic triad",
-      "bone mineral density",
-      "energy availability"
+      "pid",
+      "pelvic inflammation",
+      "pelvic inflammatory disease",
+      "upper genital tract",
+      "upper female genital tract"
     ],
-    "quote": "The female athlete triad includes menstrual dysregulation, low energy availability (EA), and a decrease in bone mineral density (BMD).",
-    "title": "Effects of Education, Nutrition, and Psychology on Preventing the Female Athlete Triad",
-    "doi": "10.7759/cureus.55380",
-    "authors": "Bijal Patel, Nicole Schneider, Pradeep Vanguri, Lailah Issac",
-    "journal": "Cureus",
-    "year": "2024",
-    "articleSection": "Introduction and background",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10982842/",
-    "edited": true
+    "quote": "Pelvic inflammatory disease (PID) is an infection-induced inflammation affecting the upper female genital tract.",
+    "title": "Cross-Sectional Imaging of Pelvic Inflammatory Disease: Diagnostic Pearls and Pitfalls on CT and MR",
+    "doi": "10.3390/diagnostics15162001",
+    "authors": "Silvia Gigli, Marco Gennarini, Roberta Valerieva Ninkova, Valentina Miceli, Federica Curti, Sandrine Riccardi, Claudia Cutonilli, Flaminia Frezza, Chiara Amoroso, Carlo Catalano, Lucia Manganaro",
+    "journal": "Diagnostics (Basel)",
+    "year": "2025",
+    "articleSection": "1. Introduction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12385091/",
+    "edited": false,
+    "comparisons": [
+      {
+        "title": "Non-Sexually Transmitted Infection (STI)-Related Pelvic Inflammatory Disease (PID)",
+        "journal": "Microorganisms",
+        "year": "2025",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12735436/"
+      },
+      {
+        "title": "Acupuncture therapies for relieving pain in pelvic inflammatory disease: A systematic review and meta-analysis",
+        "journal": "PLoS One",
+        "year": "2024",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10830011/"
+      }
+    ]
   }
 ];
